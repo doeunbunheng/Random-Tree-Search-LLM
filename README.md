@@ -4,7 +4,7 @@
 
 This project compares **randomized** and **systematic** search strategies for solving reasoning tasks with a Large Language Model (LLM). Instead of asking the model for one answer, the system lets it propose several candidate next steps, organizes them as a **search tree**, and explores that tree with **Random Search**, **Breadth-First Search (BFS)**, or **Depth-First Search (DFS)**. The results are benchmarked against a **Direct LLM** baseline.
 
-> **Status:** Under development — 5-day team project. This README documents the concept, design, structure, and plan.
+> **Status:** Under development — 5-day team project. Day 1 (setup and interface contracts) is complete: shared interfaces, module skeletons, initial datasets, tests, and the mock Streamlit UI are in place.
 
 ---
 
@@ -170,6 +170,7 @@ Random-Tree-Search-LLM/
 ├── app.py                          # Streamlit application (Module 05)
 ├── README.md
 ├── requirements.txt
+├── pytest.ini
 │
 ├── configs/
 │   └── search_config.json          # Model, depth, branching factor, budget, seed
@@ -189,6 +190,7 @@ Random-Tree-Search-LLM/
 │   └── 04_evaluation.ipynb         # Module 04
 │
 ├── src/
+│   ├── config.py                   # SearchConfig + loader        (Module 01)
 │   ├── llm_client.py               # Ollama connection            (Module 01)
 │   ├── prompts.py                  # Prompt templates             (Module 01)
 │   ├── pipeline.py                 # End-to-end orchestration     (Module 01)
@@ -205,6 +207,10 @@ Random-Tree-Search-LLM/
 │       └── dfs.py
 │
 ├── tests/
+│   ├── test_config.py              # Module 01
+│   ├── test_llm_client.py          # Module 01
+│   ├── test_prompts.py             # Module 01
+│   ├── test_pipeline.py            # Module 01
 │   ├── test_tree.py                # Module 02
 │   ├── test_search.py              # Module 03
 │   ├── test_evaluator.py           # Module 04

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "logic_001",
+    "type": "logical_reasoning",
+    "problem": "All cats are mammals. All mammals are animals. Are all cats animals? Answer Yes or No.",
+    "answer": "Yes"
+  },
+  {
+    "id": "logic_002",
+    "type": "logical_reasoning",
+    "problem": "All roses are flowers. Some flowers fade quickly. Does it logically follow that some roses fade quickly? Answer Yes or No.",
+    "answer": "No"
+  },
+  {
+    "id": "logic_003",
+    "type": "logical_reasoning",
+    "problem": "If it rains, the ground is wet. The ground is wet. Does it necessarily follow that it rained? Answer Yes or No.",
+    "answer": "No"
+  },
+  {
+    "id": "logic_004",
+    "type": "logical_reasoning",
+    "problem": "What number comes next in the sequence: 2, 4, 8, 16, ...?",
+    "answer": "32"
+  },
+  {
+    "id": "logic_005",
+    "type": "logical_reasoning",
+    "problem": "If today is Monday, what day of the week is 3 days later?",
+    "answer": "Thursday"
+  },
+  {
+    "id": "logic_006",
+    "type": "logical_reasoning",
+    "problem": "A is taller than B, and B is taller than C. Who is the tallest?",
+    "answer": "A"
+  },
+  {
+    "id": "logic_007",
+    "type": "logical_reasoning",
+    "problem": "All engineers use computers. Maria does not use a computer. Is Maria an engineer? Answer Yes or No.",
+    "answer": "No"
+  },
+  {
+    "id": "logic_008",
+    "type": "logical_reasoning",
+    "problem": "Which number does not belong in the group: 3, 5, 7, 9?",
+    "answer": "9"
+  },
+  {
+    "id": "logic_009",
+    "type": "logical_reasoning",
+    "problem": "If A > B and C > A, who is the smallest?",
+    "answer": "B"
+  },
+  {
+    "id": "logic_010",
+    "type": "logical_reasoning",
+    "problem": "If all squares are rectangles, is every rectangle necessarily a square? Answer Yes or No.",
+    "answer": "No"
+  }
+]

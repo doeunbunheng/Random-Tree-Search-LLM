@@ -1,0 +1,11 @@
+{
+  "model": "qwen2.5:3b",
+  "base_url": "http://localhost:11434",
+  "temperature": 0.7,
+  "max_depth": 3,
+  "branching_factor": 3,
+  "max_nodes": 40,
+  "max_llm_calls": 40,
+  "seed": 42,
+  "request_timeout": 120
+}
