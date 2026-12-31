@@ -54,3 +54,25 @@ def test_build_direct_prompt():
     prompt = build_direct_prompt("What is 2 + 2?")
     assert "What is 2 + 2?" in prompt
     assert "Final answer:" in prompt
+
+
+def test_parse_candidates_cleans_markdown_and_parenthesis_numbering():
+    text = '1) **Combine 5 and 2**\n2) "Use 4 next"\n3) `Try division`\n'
+    assert parse_candidates(text, 5) == ["Combine 5 and 2", "Use 4 next", "Try division"]
+
+
+def test_parse_candidates_dedupes_case_insensitively():
+    text = "1. Use 4 next\n2. use 4 next\n3. Try division\n"
+    assert parse_candidates(text, 5) == ["Use 4 next", "Try division"]
+
+
+def test_parse_candidates_ignores_blank_and_fenced_lines():
+    text = "```text\n\n- First step\n\n```\n- Second step\n"
+    assert parse_candidates(text, 5) == ["First step", "Second step"]
+
+
+def test_parse_final_answer_handles_case_and_fullwidth_colon():
+    assert parse_final_answer("Reasoning.\nFINAL ANSWER: 43") == "43"
+    assert parse_final_answer("Reasoning.\nFinal answer\uFF1A 43") == "43"
+    assert parse_final_answer("Final answer: `42`") == "42"
+    assert parse_final_answer("Final answer: 'yes'") == "yes"
