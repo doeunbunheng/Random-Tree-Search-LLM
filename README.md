@@ -6,6 +6,8 @@ This project compares **randomized** and **systematic** search strategies for so
 
 > **Status:** Under development — 5-day team project. Day 1 (setup and interface contracts) is complete: shared interfaces, module skeletons, initial datasets, tests, and the mock Streamlit UI are in place.
 
+**Project docs:** [Architecture & data flow](docs/architecture.md) · [Interface contracts](docs/interface_contracts.md) · [Setup & verification](docs/setup.md) · [Contributing & review guide](docs/contributing.md)
+
 ---
 
 ## Table of Contents
@@ -172,6 +174,11 @@ Random-Tree-Search-LLM/
 ├── requirements.txt
 ├── pytest.ini
 │
+├── .github/
+│   ├── pull_request_template.md
+│   └── workflows/
+│       └── tests.yml               # CI: pytest on Python 3.11 and 3.12
+│
 ├── configs/
 │   └── search_config.json          # Model, depth, branching factor, budget, seed
 │
@@ -179,6 +186,12 @@ Random-Tree-Search-LLM/
 │   ├── mathematics.json            # Module 04
 │   ├── logical_reasoning.json
 │   └── game_of_24.json
+│
+├── docs/
+│   ├── architecture.md             # Components, data flow, error handling
+│   ├── interface_contracts.md      # Frozen interfaces for all modules
+│   ├── setup.md                    # Install, configure, verify
+│   └── contributing.md             # Branch, commit, PR and review workflow
 │
 ├── experiments/
 │   ├── run_baseline.py             # Direct LLM baseline          (Module 01)
@@ -206,8 +219,12 @@ Random-Tree-Search-LLM/
 │       ├── bfs.py
 │       └── dfs.py
 │
+├── scripts/
+│   └── check_environment.py        # Verify Python, packages, config, Ollama (Module 01)
+│
 ├── tests/
 │   ├── test_config.py              # Module 01
+│   ├── test_environment.py         # Module 01
 │   ├── test_llm_client.py          # Module 01
 │   ├── test_prompts.py             # Module 01
 │   ├── test_pipeline.py            # Module 01
